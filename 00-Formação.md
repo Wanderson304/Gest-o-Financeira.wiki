@@ -15,5 +15,5 @@ Associado a [Administração Financeira e Orçamentária](https://github.com/Wan
 
 [Curso Analises de Balanço](https://www.ev.org.br/cursos/Analise-de-Balan%C3%A7os) <br>
 [Curso de Formação Prática de Gestores Financeiros](https://www.udemy.com/course/curso-de-formacao-pratica-de-gestores-financeiros/) <br>
-[Matemática financeira com hp 12c](https://www.ev.org.br/cursos/matematica-financeira-com-o-uso-da-hp-12c) <br>
+
 
