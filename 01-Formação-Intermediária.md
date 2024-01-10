@@ -1,4 +1,4 @@
 **01 Formação Intermediária**
 
-[Pós em Administração FInaceira]() <br>
+[Pós em Gestão Financeira Financeira]() <br>
 [MBA em Finanças Corporativas]() <br>
