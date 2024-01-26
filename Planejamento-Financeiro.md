@@ -5,4 +5,5 @@
 [Educação Financeira e Planejamento Financeiro Pessoal](https://www.udemy.com/course/educacao-financeira-e-planejamento-financeiro-pessoal/) <br>
 [Planejamento e Modelagem Financeira - Para PM empresas](https://www.udemy.com/course/planejamento-e-modelagem-financeira-para-pm-empresas/) <br>
 [Projeção de Folha de Pagamento](https://www.udemy.com/course/projeca-folha-de-pagamento/) <br>
+[Curso Preparatório Certificação CFP](https://www.udemy.com/course/curso-preparatorio-certificacao-cfp/) <br>
 
