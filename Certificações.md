@@ -4,5 +4,6 @@
 [Detalhes sobre certificações](https://www.idinheiro.com.br/investimentos/certificacoes-do-mercado-financeiro/) <br>
 
 [CPA-10]() - Conhecimentos Financeiro<br>
-[CFP]() - Planejamento Finaceiro<br>
+[CPA-10]() - Conhecimento em Investimento <br>
+[CFP]() - Planejamento Financeiro<br>
 
