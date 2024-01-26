@@ -1,6 +1,7 @@
 **Certificações**
 
 [Detalhes sobre certificações](https://valorinveste.globo.com/objetivo/empreenda-se/noticia/2021/08/26/veja-quais-sao-as-principais-certificacoes-para-trabalhar-no-mercado-financeiro.ghtml) <br>
+[Detalhes sobre certificações](https://www.idinheiro.com.br/investimentos/certificacoes-do-mercado-financeiro/) <br>
 
 [CPA-10]() - Conhecimentos Financeiro<br>
 [CFP]() - Planejamento Finaceiro<br>
