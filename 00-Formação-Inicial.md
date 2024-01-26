@@ -5,6 +5,7 @@ Associado a [Administração Financeira e Orçamentária](https://github.com/Wan
 **_Básico_**
 
 [Curso de Formação Assistente Financeiro](https://www.udemy.com/course/curso-de-formacao-assistente-financeiro/) <br>
+[Curso Assistente Financeiro](https://www.youtube.com/watch?v=kepU4nFLinE&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU&index=11) - [[Apenas Assistir]]<br>
 
 **_Intermediário_**
 
