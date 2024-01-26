@@ -1,3 +1,4 @@
 **Sites e Blogs**
 
-[Mundo Financeiro](https://mundofinanceiro.com.br/) <br>
+[Monica Serra - Finanças](https://www.youtube.com/@MonicaSerraFinancas/playlists) - Youtube<br>
+[Mundo Financeiro](https://mundofinanceiro.com.br/) - Site  <br>
