@@ -10,7 +10,7 @@ Associado a [Administração Financeira e Orçamentária](https://github.com/Wan
 
 **_Intermediário_**
 
-[Técnicas e fórmulas para gestão orçamentária, do Estagiário ao Especialista em Planejamento Financeiro](https://www.udemy.com/course/curso-orcamento-e-fluxo-de-caixa-em-excel/) <br>
+[Modelagem Financeira, Valuation e Gestão financeira no Excel](https://www.udemy.com/course/modelagem-financeira-valuation-e-gestao-financeira-no-excel/?couponCode=KEEPLEARNING) <br>
 [Curso Contabilidade-Empresarial](https://www.ev.org.br/cursos/Contabilidade-Empresarial) <br>
 
 **_Avançado_**
