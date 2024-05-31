@@ -5,5 +5,5 @@
 
 [CPA-10]() - Conhecimentos Financeiro<br>
 [CPA-10]() - Conhecimento em Investimento <br>
-[CFP]() - Planejamento Financeiro<br>
+
 
