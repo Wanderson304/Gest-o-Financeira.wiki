@@ -5,6 +5,6 @@
 
 [CPA-10]() - Conhecimentos Financeiro<br>
 [CPA-10]() - Conhecimento em Investimento <br>
-[Ancord](https://www.infomoney.com.br/guias/prova-ancord/) - Agente Autônomo de Investimentos <br>
+[Ancord](https://www.infomoney.com.br/guias/prova-ancord/) - Acessor Investimentos <br>
 
 
