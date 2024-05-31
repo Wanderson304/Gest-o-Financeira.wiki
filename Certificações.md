@@ -4,7 +4,18 @@
 [Detalhes sobre certificações](https://www.idinheiro.com.br/investimentos/certificacoes-do-mercado-financeiro/) <br>
 
 [CPA-10]() - Conhecimentos Financeiro<br>
+
+[????]() <br>
+[????]() <br>
+
 [CPA-10]() - Conhecimento em Investimento <br>
+
+[????]() <br>
+[????]() <br>
+
 [Ancord](https://www.infomoney.com.br/guias/prova-ancord/) - Acessor Investimentos <br>
+
+[Curso preparatório]()https://www.topinvest.com.br/cursos/curso-ancord-aai/ <br>
+[????]() <br>
 
 
