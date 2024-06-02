@@ -15,7 +15,8 @@ MERCADO DE CAPITAIS E AÇÕES
 **CPA-20** - Conhecimento em Investimento <br>
 
 [PROVA CPA-20: COMO FUNCIONA, O QUE CAI E COMO ESTUDAR?](https://www.topinvest.com.br/prova-cpa-20/) <br>
-[Curso preparatório](https://www.topinvest.com.br/cursos/curso-anbima-cpa20/) <br>
+[Curso preparatório 1](https://www.topinvest.com.br/cursos/curso-anbima-cpa20/) <br>
+[Curso preparatório 2](https://www.youtube.com/watch?v=e-8bwVU3csg&list=PLSkeYJRHX0YnV-JIJAEHhFFFyy5icvNDm) <br>
 
 **CNPI – Analista Fundamentalista** <br>
 
