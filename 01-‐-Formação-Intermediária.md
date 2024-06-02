@@ -9,8 +9,7 @@
 [Lançamento Contabil](https://gjsolucoescontabeis.com.br/treinamentos/lancamentos-contabeis/?fbclid=IwZXh0bgNhZW0CMTAAAR1ae2_aFDCP4g6QbvCQo6JxU8PVxZo90FcY7tS8D82mRM7T64dcFQDirZY_aem_AT-7s2qAuK9bCjagnbYmQXc_jgkhVqD5BRTn8_FCAwiheIRCXacS8POhUWKz4uyiocoYCbn1D86pVract2uPCTwZ) <br>
 
 [Valuation - Avaliação de Empresas](https://cursos.anbima.com.br/detalhes-item/61a0e06f271d2829b338c8fb/Coloque%20o%20risco%20a%20seu%20favor) <br>
-[Valuation (Valoração de empresas)](https://www.udemy.com/course/valuation-valoracao-de-empresas/) <br>
 [Análise Fundamentalista e Valuation](https://www.udemy.com/course/analise-fundamentalista-e-valuation/?couponCode=2021PM25) <br>
 [Modelagem Financeira em Excel: DCF Valuation Model](https://www.udemy.com/course/valuation-modelagem-excel/?couponCode=2021PM25) <br>
-[Valuation Pro](https://descomplicont.com/valuation-ga?gad_source=1&gclid=CjwKCAjwjeuyBhBuEiwAJ3vuoSHFbFv0y_ebusQH9loLmmBO2zC-hr6Uks5_7BYt55gtGR-a-nhbexoCnxsQAvD_BwE) - [[Em Analises]]<br> 
+[Valuation E MOdelagem Pro](https://valuationnapratica.com.br/) - [[Em Analises]]<br> 
 
