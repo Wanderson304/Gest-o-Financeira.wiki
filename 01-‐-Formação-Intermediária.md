@@ -11,5 +11,5 @@
 [Valuation - Avaliação de Empresas](https://cursos.anbima.com.br/detalhes-item/61a0e06f271d2829b338c8fb/Coloque%20o%20risco%20a%20seu%20favor) <br>
 [Análise Fundamentalista e Valuation](https://www.udemy.com/course/analise-fundamentalista-e-valuation/?couponCode=2021PM25) <br>
 [Modelagem Financeira em Excel: DCF Valuation Model](https://www.udemy.com/course/valuation-modelagem-excel/?couponCode=2021PM25) <br>
-[Valuation E MOdelagem Pro](https://valuationnapratica.com.br/) - [[Em Analises]]<br> 
+[Valuation E Modelagem Pro](https://valuationnapratica.com.br/) - [[Em Analises]]<br> 
 
