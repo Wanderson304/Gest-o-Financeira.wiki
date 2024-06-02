@@ -21,16 +21,21 @@ MERCADO DE CAPITAIS E AÇÕES
 **CNPI – Analista Fundamentalista** <br>
 
 [CERTIFICAÇÃO CNPI: O QUE É, QUAIS OS REQUISITOS E COMO TIRAR?](https://www.topinvest.com.br/cnpi-certificacao/) <br>
-[Curso Preparatório](https://www.topinvest.com.br/cursos/preparatorio-para-certificacao-cnpi/) <br>
+[Curso Preparatório 1](https://www.youtube.com/watch?v=GCGI-YgmTeU&list=PLkGJSmmlKAPZIwWz1EF2xEEYye_VeqnRY) <br>
+[Curso Preparatório 2 - Fase 2 e Fase 2](https://www.topinvest.com.br/cursos/preparatorio-para-certificacao-cnpi/) <br>
 
 Para receber a certificação _[[CNPI - Analista Fundamentalista]]_ você precisa ser aprovado <br>
 nos dois exames abaixo: _Fase 1_ e _Fase 2_ <br>
 
 _**Fase 1:**_<br>
 Prova CB – Conteúdo Brasileiro - Analista Fundamentalista<br>
+[Preparatório 1]() <br>
+[Preparatório 2](https://www.youtube.com/watch?v=49RopWOpmYU) <br>
 
 **Fase 2:**<br>
 CG1 – Conteúdo Global 1 - Analista Fundamentalista<br>
+[Preparatório 1]() <br>
+[Preparatório 1]() <br>
 
 ================================================<br>
 **MERCADO BANCÁRIO E GESTÃO DE CARTEIRA DE CLIENTES** 
