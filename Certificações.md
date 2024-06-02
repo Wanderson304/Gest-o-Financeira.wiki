@@ -37,6 +37,8 @@ CG1 – Conteúdo Global 1 - Analista Fundamentalista<br>
 [Preparatório 1]() <br>
 [Preparatório 1]() <br>
 
+[[_Até aqui você já está capacitado para trabalhar como Analista de Investimentos_]]
+
 ================================================<br>
 **MERCADO BANCÁRIO E GESTÃO DE CARTEIRA DE CLIENTES** 
 
