@@ -9,7 +9,8 @@ MERCADO DE CAPITAIS E AÇÕES
 **CPA-10** - Conhecimentos Financeiro<br>
 
 [CPA-10 VALE A PENA: BENEFÍCIOS, QUANTO CUSTA E COMO SE PREPARAR](https://www.topinvest.com.br/vale-a-pena-fazer-a-cpa-10/) <br>
-[Curso preparatório](https://www.topinvest.com.br/cursos/curso-anbima-cpa10/?utm_source=google_ads&utm_medium=search&utm_campaign=cpa-10&gad_source=1&gclid=Cj0KCQjw6uWyBhD1ARIsAIMcADpMNIv8lzORGqJZ3Qo3lc395skvsz325IlyMD-s7Li_pjmkZgrTZTQaAtYLEALw_wcB) <br>
+[Curso preparatório 1](https://www.youtube.com/watch?v=qmUQMWefhIo&list=PLSkeYJRHX0YkNgaaucf9J7hcuO08P0Xwq&index=1) <br>
+[Curso preparatório 2](https://www.topinvest.com.br/cursos/curso-anbima-cpa10/?utm_source=google_ads&utm_medium=search&utm_campaign=cpa-10&gad_source=1&gclid=Cj0KCQjw6uWyBhD1ARIsAIMcADpMNIv8lzORGqJZ3Qo3lc395skvsz325IlyMD-s7Li_pjmkZgrTZTQaAtYLEALw_wcB) <br>
 
 **CPA-20** - Conhecimento em Investimento <br>
 
