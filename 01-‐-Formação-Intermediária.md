@@ -14,5 +14,5 @@
 [Valuation (Valoração de empresas)](https://www.udemy.com/course/valuation-valoracao-de-empresas/) <br>
 [Análise Fundamentalista e Valuation](https://www.udemy.com/course/analise-fundamentalista-e-valuation/?couponCode=2021PM25) <br>
 [Modelagem Financeira em Excel: DCF Valuation Model](https://www.udemy.com/course/valuation-modelagem-excel/?couponCode=2021PM25) <br>
-[Valuation e Modelagem Financeira na Prática](https://www.manapratica.com/?gclid=CjwKCAjwjeuyBhBuEiwAJ3vuoSXYDVYHJf0tEBPx7FGcLQyjy7gnBwxqQxfuj-5j_abLIQBmDK-BXBoCSNEQAvD_BwE) - [[Em Analises]]<br> 
+[Valuation Pro](https://descomplicont.com/valuation-ga?gad_source=1&gclid=CjwKCAjwjeuyBhBuEiwAJ3vuoSHFbFv0y_ebusQH9loLmmBO2zC-hr6Uks5_7BYt55gtGR-a-nhbexoCnxsQAvD_BwE) - [[Em Analises]]<br> 
 
