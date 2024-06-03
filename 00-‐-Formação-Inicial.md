@@ -5,6 +5,7 @@ Associado a [Administração Financeira e Orçamentária](https://github.com/Wan
 [Curso de Formação Assistente Financeiro](https://www.udemy.com/course/curso-de-formacao-assistente-financeiro/) <br>
 [Analista de Finanças - Orçamento e Fluxo de Caixa em Excel](https://www.udemy.com/course/curso-orcamento-e-fluxo-de-caixa-em-excel/?couponCode=KEEPLEARNING) <br>
 [Finanças Corporativas](https://www.udemy.com/course/financas-corporativas-h/?couponCode=KEEPLEARNING) <br>
+[Análise de Balanços - Curso Prático Gratuito para Iniciantes](https://www.youtube.com/watch?v=w4OQ7pRoZwY&list=PLDff-1gxLp-pGX3zaPcPLj927W66sByXM&index=1) <br>
 
 
 
