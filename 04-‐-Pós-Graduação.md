@@ -3,6 +3,8 @@ Pós graduação
 _**Básico**_
 
 [Pós em Gestão Financeira](https://www.facuvale.com.br/curso/mba-em-gestao-financeira) <br>
+[Certificação CPA-10 - Veja Aqui](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
+[Certificação CPA-20 - Veja Aqui](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
 
 _**Intermediário**_
 
