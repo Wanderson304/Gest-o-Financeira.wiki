@@ -11,6 +11,7 @@ MERCADO DE CAPITAIS E AÇÕES
 [CPA-10 VALE A PENA: BENEFÍCIOS, QUANTO CUSTA E COMO SE PREPARAR](https://www.topinvest.com.br/vale-a-pena-fazer-a-cpa-10/) <br>
 [Curso preparatório 1](https://www.youtube.com/watch?v=qmUQMWefhIo&list=PLSkeYJRHX0YkNgaaucf9J7hcuO08P0Xwq&index=1) <br>
 [Curso preparatório 2](https://www.topinvest.com.br/cursos/curso-anbima-cpa10/?utm_source=google_ads&utm_medium=search&utm_campaign=cpa-10&gad_source=1&gclid=Cj0KCQjw6uWyBhD1ARIsAIMcADpMNIv8lzORGqJZ3Qo3lc395skvsz325IlyMD-s7Li_pjmkZgrTZTQaAtYLEALw_wcB) <br>
+[SIMULADO CPA-10](https://www.youtube.com/watch?v=TRK7yhxTJQI&list=PLmj2G9ag3nrgE_ucnSknJ3YFyfGPCuJVI) <br>
 
 **CPA-20** - Conhecimento em Investimento <br>
 
@@ -29,6 +30,10 @@ MERCADO DE CAPITAIS E AÇÕES
 [Curso Preparatório Ancord | Maratona de Simulados | DIA 2](https://www.youtube.com/watch?v=jkwyU1UAFdI) <br>
 [Curso Preparatório Ancord | Maratona de Simulados | DIA 3](https://www.youtube.com/watch?v=--IgrIiIk8E) <br>
 [Curso Preparatório Ancord | Maratona de Simulados | DIA 4](https://www.youtube.com/watch?v=mbA23Saqxc4) <br>
+[Curso Preparatório Ancord | Maratona de Simulados | DIA 5](https://www.youtube.com/watch?v=LjWUHB4vH9M) <br>
+[Curso Preparatório Ancord | Maratona de Simulados | DIA 6](https://www.youtube.com/watch?v=iXbEanOb9kg) <br>
+[INTENSIVÃO PRÉ PROVA ANCORD 2023 - SÓ QUESTÕES DE PROVA](https://www.youtube.com/watch?v=pB8FE7TPlpI) <br>
+[SIMULADO ACORD](https://www.youtube.com/watch?v=JfxApUsoueM&list=PLmj2G9ag3nrgZXPZ0whozhmDYf7P3cZ3t&index=7) <br>
 
 ================================================
 
