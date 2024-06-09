@@ -55,7 +55,7 @@ CG1 – Conteúdo Global 1 - Analista Fundamentalista<br>
 
 ================================================<br>
 
-**MERCADO BANCÁRIO E GESTÃO DE CARTEIRA DE CLIENTES** 
+**MERCADO BANCÁRIO E GESTÃO DE CARTEIRA DE CLIENTES DE ALTA RENDA** 
 
 
 **CEA** - Especialista em Investimentos
