@@ -18,6 +18,20 @@ MERCADO DE CAPITAIS E AÇÕES
 [Curso preparatório 1](https://www.topinvest.com.br/cursos/curso-anbima-cpa20/) <br>
 [Curso preparatório 2](https://www.youtube.com/watch?v=e-8bwVU3csg&list=PLSkeYJRHX0YnV-JIJAEHhFFFyy5icvNDm) <br>
 
+**ACORD** - Agente de Investimento <br>
+
+[PROVA ACORD](https://blog.toroinvestimentos.com.br/investimentos/ancord/) <br>
+[CUrso ANcord](https://www.youtube.com/playlist?list=PLcb2MksSdCgIFl_lpkGwCy2qZNxr0p1Ep) <br>
+[CURSO HP-12C COMPLETO - PREPARATÓRIO ANCORD / CEA / CPA-20 E OUTRAS (PARTE 1)](https://www.youtube.com/watch?v=cDKo1YTaNGk) <br>
+[CURSO HP-12C COMPLETO - PREPARATÓRIO ANCORD / CEA / CPA-20 E OUTRAS (PARTE 2)](https://www.youtube.com/watch?v=igwtkt1xu28) <br>
+[AULA ANCORD (DIVERSOS TEMAS)](https://www.youtube.com/playlist?list=PLl3u9lLVOhNNuzZ8qNwMP4FgSxKe25pv0) <br>
+[Curso Preparatório Ancord | Maratona de Simulados | DIA 1](https://www.youtube.com/watch?v=WO6B9EDhqPk) <br>
+[Curso Preparatório Ancord | Maratona de Simulados | DIA 2](https://www.youtube.com/watch?v=jkwyU1UAFdI) <br>
+[Curso Preparatório Ancord | Maratona de Simulados | DIA 3](https://www.youtube.com/watch?v=--IgrIiIk8E) <br>
+[Curso Preparatório Ancord | Maratona de Simulados | DIA 4](https://www.youtube.com/watch?v=mbA23Saqxc4) <br>
+
+================================================
+
 **CNPI – Analista Fundamentalista** <br>
 
 [CERTIFICAÇÃO CNPI: O QUE É, QUAIS OS REQUISITOS E COMO TIRAR?](https://www.topinvest.com.br/cnpi-certificacao/) <br>
@@ -40,6 +54,7 @@ CG1 – Conteúdo Global 1 - Analista Fundamentalista<br>
 [[Até aqui você já está capacitado para trabalhar como Analista de Investimentos]]
 
 ================================================<br>
+
 **MERCADO BANCÁRIO E GESTÃO DE CARTEIRA DE CLIENTES** 
 
 
