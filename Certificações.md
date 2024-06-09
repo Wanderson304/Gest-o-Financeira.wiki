@@ -55,6 +55,7 @@ CG1 – Conteúdo Global 1 - Analista Fundamentalista<br>
 
 **Outros**
 
+[Certificação Ancord](https://blog.toroinvestimentos.com.br/investimentos/ancord/) <br>
 [TOP Invest](https://www.topinvest.com.br/) - Cursos e preparatórios<br>
 
 
