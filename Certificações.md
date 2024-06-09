@@ -22,6 +22,7 @@ MERCADO DE CAPITAIS E AÇÕES
 **ACORD** - Agente de Investimento <br>
 
 [PROVA ACORD](https://blog.toroinvestimentos.com.br/investimentos/ancord/) <br>
+[Curso Preparat´rio](https://www.topinvest.com.br/cursos/curso-ancord-aai/) - [[Use apenas como referencia]] <br>
 [CUrso ANcord](https://www.youtube.com/playlist?list=PLcb2MksSdCgIFl_lpkGwCy2qZNxr0p1Ep) <br>
 [CURSO HP-12C COMPLETO - PREPARATÓRIO ANCORD / CEA / CPA-20 E OUTRAS (PARTE 1)](https://www.youtube.com/watch?v=cDKo1YTaNGk) <br>
 [CURSO HP-12C COMPLETO - PREPARATÓRIO ANCORD / CEA / CPA-20 E OUTRAS (PARTE 2)](https://www.youtube.com/watch?v=igwtkt1xu28) <br>
