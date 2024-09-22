@@ -13,5 +13,5 @@ _**Intermediário**_
 
 _**Outras opções de Pós/MBA**_
 
-[MBA em Modelagem Financeira, M&A e Valuation](https://vemprapuc.pucminas.br/mba-em-modelagem-financeira-m-amp-a-e-valuation) <br>
+[]() <br>
 
