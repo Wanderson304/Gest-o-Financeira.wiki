@@ -17,3 +17,5 @@
 [Modelagem Financeira em Excel: DCF Valuation Model](https://www.udemy.com/course/valuation-modelagem-excel/?couponCode=2021PM25) <br>
 [Valuation E Modelagem Pro](https://valuationnapratica.com.br/) - [[Em Analises]]<br> 
 
+[MBA Executivo em Gestão de Investimentos](https://www.faceminas.com.br/curso/mba-executivo-em-gestao-de-investimentos)
+
