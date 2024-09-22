@@ -8,6 +8,7 @@
 [Especialista em análise de Balanço e DRE (indicadores)](https://www.udemy.com/course/especialista-em-analise-de-balanco-e-dre-indicadores/) <br>
 
 [Certificação CPA-20 - Veja Aqui](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
+[MBA em Economia, Mercado e Finanças](https://faculdadefocus.com.br/curso/mba-em-economia-mercado-e-financas)
 
 [Curso Contabilidade-Empresarial](https://www.ev.org.br/cursos/Contabilidade-Empresarial) <br>
 [Lançamento Contabil](https://gjsolucoescontabeis.com.br/treinamentos/lancamentos-contabeis/?fbclid=IwZXh0bgNhZW0CMTAAAR1ae2_aFDCP4g6QbvCQo6JxU8PVxZo90FcY7tS8D82mRM7T64dcFQDirZY_aem_AT-7s2qAuK9bCjagnbYmQXc_jgkhVqD5BRTn8_FCAwiheIRCXacS8POhUWKz4uyiocoYCbn1D86pVract2uPCTwZ) <br>
