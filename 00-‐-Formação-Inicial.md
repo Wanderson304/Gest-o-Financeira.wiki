@@ -9,6 +9,8 @@ Associado a [Administração Financeira e Orçamentária](https://github.com/Wan
 [Análise de Balanços - Curso Prático Gratuito para Iniciantes](https://www.youtube.com/watch?v=w4OQ7pRoZwY&list=PLDff-1gxLp-pGX3zaPcPLj927W66sByXM&index=1) <br>
 [Certificação CPA-10 - Veja Aqui](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
 
+Tente tirar a certificação [CPA-10](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
+
 [Pós em Gestão Financeira](https://faculdadefocus.com.br/curso/mba-em-gestao-financeira)
 
 
