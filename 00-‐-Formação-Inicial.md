@@ -8,6 +8,8 @@ Associado a [Administração Financeira e Orçamentária](https://github.com/Wan
 [Finanças Corporativas](https://www.udemy.com/course/financas-corporativas-h/?couponCode=KEEPLEARNING) <br>
 [Análise de Balanços - Curso Prático Gratuito para Iniciantes](https://www.youtube.com/watch?v=w4OQ7pRoZwY&list=PLDff-1gxLp-pGX3zaPcPLj927W66sByXM&index=1) <br>
 
+[Pós em Gestão Financeira](https://faculdadefocus.com.br/curso/mba-em-gestao-financeira)
+
 
 
 
