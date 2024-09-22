@@ -23,5 +23,5 @@ Tente tirar a certificação [CPA-20](https://github.com/Wanderson304/Gest-o-Fin
 [Valuation E Modelagem Pro](https://valuationnapratica.com.br/) - [[Em Analises]]<br> 
 
 [MBA Executivo em Gestão de Investimentos](https://www.faceminas.com.br/curso/mba-executivo-em-gestao-de-investimentos) <br>
-[Pós-Graduaçãoem M&A](https://direito.galiciaeducacao.com.br/produto/pos-graduacao-em-ma/?srsltid=AfmBOopGp90KRlxlsFUUeN5ZhVsbyDIKRgILp_x8BMW3rPyCsBMD70gF) <br>
+[Pós-graduação em Fusões e Aquisições](https://direito.galiciaeducacao.com.br/produto/pos-graduacao-em-ma/?srsltid=AfmBOopGp90KRlxlsFUUeN5ZhVsbyDIKRgILp_x8BMW3rPyCsBMD70gF) <br>
 
