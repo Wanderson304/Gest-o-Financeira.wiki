@@ -11,7 +11,8 @@ _**Intermediário**_
 [MBA em Finanças e Investimentos](https://portal.uniasselvi.com.br/posgraduacao/mba-em-financas-e-investimentos-na-era-digital/ead?gclid=CjwKCAjwx-CyBhAqEiwAeOcTde45EukRtNbAwSIRsw7qou3_vHFQgtK7LA0zURYQKpb3-eMB3Jj5KhoCaKQQAvD_BwE) <br>
 [MBA Executivo em Gestão de Investimentos](https://www.faceminas.com.br/curso/mba-executivo-em-gestao-de-investimentos) <br>
 
-_**Outras opções de Pós/MBA**_
+_**Avançado**_
 
-[]() <br>
+[MBA em Planejamento Financeiro - SharkPRO](https://faculdadefocus.com.br/curso/planejamento_financeiro_sharkpro) <br>
+[MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) <br>
 
