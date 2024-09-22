@@ -3,8 +3,7 @@ Pós graduação
 _**Básico**_
 
 [Pós em Gestão Financeira](https://faculdadefocus.com.br/curso/mba-em-gestao-financeira) <br>
-[Certificação CPA-10 - Veja Aqui](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
-[Certificação CPA-20 - Veja Aqui](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
+[MBA em Economia, Mercado e Finanças](https://faculdadefocus.com.br/curso/mba-em-economia-mercado-e-financas) <br>
 
 _**Intermediário**_
 
