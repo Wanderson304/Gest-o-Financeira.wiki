@@ -12,6 +12,7 @@ Associado a [Administração Financeira e Orçamentária](https://github.com/Wan
 Tente tirar a certificação [CPA-10](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
 
 [Pós em Gestão Financeira](https://faculdadefocus.com.br/curso/mba-em-gestao-financeira)
+[MBA Executivo em Administração Financeira](https://unyleya.edu.br/pos-graduacao-ead/curso/mba-executivo-em-administracao-financeira) <br>
 
 
 
