@@ -26,3 +26,5 @@ Tente tirar a certificação [CPA-20](https://github.com/Wanderson304/Gest-o-Fin
 [Pós-graduação em Fusões e Aquisições](https://direito.galiciaeducacao.com.br/produto/pos-graduacao-em-ma/?srsltid=AfmBOopGp90KRlxlsFUUeN5ZhVsbyDIKRgILp_x8BMW3rPyCsBMD70gF) <br>
 
 [[Arisque uma vaga de analista de Investimento]]
+
+Siga para formação [Avançada](https://github.com/Wanderson304/Gest-o-Financeira/wiki/03-%E2%80%90-Forma%C3%A7%C3%A3o-Avan%C3%A7ada) <br>
