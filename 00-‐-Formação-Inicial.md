@@ -1,6 +1,7 @@
 **Formação Inicial**
 
 Associado a [Administração Financeira e Orçamentária](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.5-Administra%C3%A7%C3%A3o-Financeira-e-Or%C3%A7ament%C3%A1ria) <br>
+Associado a [GSTI-Gestao-finaceira-de-TI](https://github.com/Wanderson304/GSTI-Gestao-finaceira-de-TI) <br>
 
 [Assistente de Departamento Financeiro](https://www.youtube.com/watch?v=uDe-XYTsP1c&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU) - Aula 06 - ... <br>
 [Curso de Formação Assistente Financeiro](https://www.udemy.com/course/curso-de-formacao-assistente-financeiro/) <br>
