@@ -12,6 +12,7 @@
 
 [Formação de Especialistas em Controles Internos](https://crossoverbusinessschool.com/combos/cics-ead-formacao-de-especialistas-em-controles-internos) <br>
 [MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
+[Pós-graduação em auditoria e controles internos](https://www.fecap.br/pos-graduacao/auditoria-e-controles-internos/) <br>
 [Pós-graduação em Compliance](https://faculdadefocus.com.br/curso/pos-graduacao-em-compliance) <br>
 
 [MBA em Compliance e Gestão de Riscos](https://faculdadefocus.com.br/curso/mba-em-compliance-e-gestao-de-riscos-cenes) <br>
