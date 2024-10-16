@@ -15,4 +15,5 @@
 [Pós-graduação em Compliance](https://faculdadefocus.com.br/curso/pos-graduacao-em-compliance) <br>
 
 [MBA em Compliance e Gestão de Riscos](https://faculdadefocus.com.br/curso/mba-em-compliance-e-gestao-de-riscos-cenes) <br>
+[Pós-graduação em Auditoria Fiscal](https://pos.grancursosonline.com.br/curso/auditoria-fiscal?utm_id=20253984379&device=c&gclid=Cj0KCQjwyL24BhCtARIsALo0fSD8XA3F9JaoyT1Z0GBRfQkTLbkTUtWnhftZGbLIJKRo8dZK2bvXVqcaAlo7EALw_wcB&source_campaign=&utm_source=google&utm_medium=cpc&utm_term=&utm_content=&utm_campaign=P%C3%B3s+%7C+PMAX+%7C+pos-graduacao+%7C+Convers%C3%A3o+%7C+Compra&hsa_acc=5842677193&hsa_cam=20253984379&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1) <br>
 [Pós-Graduação em Auditoria](https://www.estudesemfronteiras.com/pos-graduacao-ead/ciencias-contabeis/auditoria-600-horas) <br>
