@@ -15,5 +15,8 @@ _**Avançado**_
 
 [MBA em Planejamento Financeiro - SharkPRO](https://faculdadefocus.com.br/curso/planejamento_financeiro_sharkpro) <br>
 [MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) <br>
+
 [MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
+[Pós-graduação em Compliance](https://faculdadefocus.com.br/curso/pos-graduacao-em-compliance) <br>
 [Pós-Graduação em Auditoria](https://www.estudesemfronteiras.com/pos-graduacao-ead/ciencias-contabeis/auditoria-600-horas) <br>
+[MBA em Compliance e Gestão de Riscos](https://faculdadefocus.com.br/curso/mba-em-compliance-e-gestao-de-riscos-cenes) <br>
