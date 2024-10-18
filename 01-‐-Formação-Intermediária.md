@@ -5,12 +5,8 @@
 
 [MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
 
-Siga para formação em [Governança e compliance](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/0-Forma%C3%A7%C3%A3o) <br>
-
 [Certificação CPA-20 - Veja Aqui](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
 Tente tirar a certificação [CPA-20](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
-
-[MBA em Planejamento Financeiro - SharkPRO](https://faculdadefocus.com.br/curso/planejamento_financeiro_sharkpro) <br>
 
 [Curso Contabilidade-Empresarial](https://www.ev.org.br/cursos/Contabilidade-Empresarial) <br>
 [Lançamento Contabil](https://gjsolucoescontabeis.com.br/treinamentos/lancamentos-contabeis/?fbclid=IwZXh0bgNhZW0CMTAAAR1ae2_aFDCP4g6QbvCQo6JxU8PVxZo90FcY7tS8D82mRM7T64dcFQDirZY_aem_AT-7s2qAuK9bCjagnbYmQXc_jgkhVqD5BRTn8_FCAwiheIRCXacS8POhUWKz4uyiocoYCbn1D86pVract2uPCTwZ) <br>
