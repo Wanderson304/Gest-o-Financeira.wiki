@@ -3,6 +3,7 @@
 [Certificação CPA-20 - Veja Aqui](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
 
 Tente tirar a certificação [CPA-20](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
+
 [MBA em Planejamento Financeiro - SharkPRO](https://faculdadefocus.com.br/curso/planejamento_financeiro_sharkpro) <br>
 
 [Curso Contabilidade-Empresarial](https://www.ev.org.br/cursos/Contabilidade-Empresarial) <br>
