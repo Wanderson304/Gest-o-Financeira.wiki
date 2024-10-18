@@ -12,7 +12,7 @@ Associado a [GSTI-Gestao-finaceira-de-TI](https://github.com/Wanderson304/GSTI-G
 
 Tente tirar a certificação [CPA-10](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
 
-[Pós em Gestão Financeira](https://faculdadefocus.com.br/curso/mba-em-gestao-financeira) <br>
+[MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) <br>
 
 [Fluxo de Caixa Simples do ZERO](https://www.udemy.com/course/fluxo-de-caixa-simples-do-zero/?couponCode=LEADERSALE24A) <br>
 [Modelagem Financeira, Valuation e Gestão financeira no Excel](https://www.udemy.com/course/modelagem-financeira-valuation-e-gestao-financeira-no-excel/?couponCode=KEEPLEARNING) <br>
