@@ -16,7 +16,7 @@ Tente tirar a certificação [CPA-20](https://github.com/Wanderson304/Gest-o-Fin
 [Modelagem Financeira em Excel: DCF Valuation Model](https://www.udemy.com/course/valuation-modelagem-excel/?couponCode=2021PM25) <br>
 [Valuation E Modelagem Pro](https://valuationnapratica.com.br/) - [[Em Analises]]<br> 
 
-[MBA Executivo em Gestão de Investimentos](https://www.faceminas.com.br/curso/mba-executivo-em-gestao-de-investimentos) <br>
+[Mba Executivo em Mercado Financeiro e de Capitais - Modelo Cnpi](https://unyleya.edu.br/pos-graduacao-ead/curso/mba-executivo-em-mercado-financeiro-e-de-capitais---modelo-cnpi?keyword=&utm_source=google_pmax_y&utm_medium=cpc&utm_campaign=pmax.pos.saude.g&src=pmax.pos.saude.g&ap=google-pmax&utm_content=&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YJoy05cqafi907sTuAV55rHSyUKuj7oFqhOE9XsYGqcnwbdFjthzDBoCC6EQAvD_BwE) <br>
 [Pós-graduação em Fusões e Aquisições](https://direito.galiciaeducacao.com.br/produto/pos-graduacao-em-ma/?srsltid=AfmBOopGp90KRlxlsFUUeN5ZhVsbyDIKRgILp_x8BMW3rPyCsBMD70gF) <br>
 
 [[Arisque uma vaga de analista de Investimento]]
