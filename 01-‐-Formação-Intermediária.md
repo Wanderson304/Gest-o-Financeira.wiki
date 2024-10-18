@@ -1,6 +1,7 @@
 **Formação Intermediária**
 
 [Certificação CPA-20 - Veja Aqui](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
+
 Tente tirar a certificação [CPA-20](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
 [MBA Executivo em Administração Financeira](https://unyleya.edu.br/pos-graduacao-ead/curso/mba-executivo-em-administracao-financeira) <br>
 
