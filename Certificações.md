@@ -13,6 +13,8 @@ MERCADO DE CAPITAIS E AÇÕES
 [Curso preparatório 2](https://www.topinvest.com.br/cursos/curso-anbima-cpa10/?utm_source=google_ads&utm_medium=search&utm_campaign=cpa-10&gad_source=1&gclid=Cj0KCQjw6uWyBhD1ARIsAIMcADpMNIv8lzORGqJZ3Qo3lc395skvsz325IlyMD-s7Li_pjmkZgrTZTQaAtYLEALw_wcB) <br>
 [SIMULADO CPA-10](https://www.youtube.com/watch?v=TRK7yhxTJQI&list=PLmj2G9ag3nrgE_ucnSknJ3YFyfGPCuJVI) <br>
 
+Volte para [Formação](https://github.com/Wanderson304/Gest-o-Financeira/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Inicial) <br>
+
 **CPA-20** - Conhecimento em Investimento <br>
 
 [PROVA CPA-20: COMO FUNCIONA, O QUE CAI E COMO ESTUDAR?](https://www.topinvest.com.br/prova-cpa-20/) <br>
