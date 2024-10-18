@@ -21,7 +21,7 @@ Tente tirar a certificação [CPA-10](https://github.com/Wanderson304/Gest-o-Fin
 [Planejamento e Modelagem Financeira - Para PM empresas](https://www.udemy.com/course/planejamento-e-modelagem-financeira-para-pm-empresas/?couponCode=KEEPLEARNING) <br>
 [Especialista em análise de Balanço e DRE (indicadores)](https://www.udemy.com/course/especialista-em-analise-de-balanco-e-dre-indicadores/) <br>
 
-[MBA em Economia, Mercado e Finanças](https://faculdadefocus.com.br/curso/mba-em-economia-mercado-e-financas)
+[MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
 
 Siga para formação [Intermédiaria](https://github.com/Wanderson304/Gest-o-Financeira/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-Intermedi%C3%A1ria) <br>
 
