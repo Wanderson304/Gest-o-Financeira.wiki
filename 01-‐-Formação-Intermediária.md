@@ -7,8 +7,6 @@
 
 Siga para formação em [Governança e compliance](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/0-Forma%C3%A7%C3%A3o) <br>
 
-Formação [Intermédiaria](https://github.com/Wanderson304/Gest-o-Financeira/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-Intermedi%C3%A1ria) <br>
-
 [Certificação CPA-20 - Veja Aqui](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
 Tente tirar a certificação [CPA-20](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
 
