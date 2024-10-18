@@ -1,7 +1,15 @@
 **Formação Intermediária**
 
-[Certificação CPA-20 - Veja Aqui](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
+[Planejamento e Modelagem Financeira - Para PM empresas](https://www.udemy.com/course/planejamento-e-modelagem-financeira-para-pm-empresas/?couponCode=KEEPLEARNING) <br>
+[Especialista em análise de Balanço e DRE (indicadores)](https://www.udemy.com/course/especialista-em-analise-de-balanco-e-dre-indicadores/) <br>
 
+[MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
+
+Siga para formação em [Governança e compliance](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/0-Forma%C3%A7%C3%A3o) <br>
+
+Formação [Intermédiaria](https://github.com/Wanderson304/Gest-o-Financeira/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-Intermedi%C3%A1ria) <br>
+
+[Certificação CPA-20 - Veja Aqui](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
 Tente tirar a certificação [CPA-20](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
 
 [MBA em Planejamento Financeiro - SharkPRO](https://faculdadefocus.com.br/curso/planejamento_financeiro_sharkpro) <br>
