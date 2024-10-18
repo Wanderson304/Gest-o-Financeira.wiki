@@ -25,5 +25,7 @@ Tente tirar a certificação [CPA-10](https://github.com/Wanderson304/Gest-o-Fin
 
 [MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
 
-Siga para formação [Intermédiaria](https://github.com/Wanderson304/Gest-o-Financeira/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-Intermedi%C3%A1ria) <br>
+Siga para formação em Governança e compliance](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/0-Forma%C3%A7%C3%A3o) <br>
+
+Formação [Intermédiaria](https://github.com/Wanderson304/Gest-o-Financeira/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-Intermedi%C3%A1ria) <br>
 
