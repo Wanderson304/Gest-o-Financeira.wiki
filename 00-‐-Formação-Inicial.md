@@ -18,6 +18,8 @@ Tente tirar a certificação [CPA-10](https://github.com/Wanderson304/Gest-o-Fin
 [Modelagem Financeira, Valuation e Gestão financeira no Excel](https://www.udemy.com/course/modelagem-financeira-valuation-e-gestao-financeira-no-excel/?couponCode=KEEPLEARNING) <br>
 [BPO Financeiro](https://github.com/Wanderson304/Gest-o-Financeira/wiki/BPO) <br>
 
+[MBA em Planejamento Financeiro - SharkPRO](https://faculdadefocus.com.br/curso/planejamento_financeiro_sharkpro) <br>
+
 [Planejamento e Modelagem Financeira - Para PM empresas](https://www.udemy.com/course/planejamento-e-modelagem-financeira-para-pm-empresas/?couponCode=KEEPLEARNING) <br>
 [Especialista em análise de Balanço e DRE (indicadores)](https://www.udemy.com/course/especialista-em-analise-de-balanco-e-dre-indicadores/) <br>
 
