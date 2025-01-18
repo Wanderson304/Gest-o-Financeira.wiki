@@ -3,7 +3,7 @@
 [Planejamento e Modelagem Financeira - Para PM empresas](https://www.udemy.com/course/planejamento-e-modelagem-financeira-para-pm-empresas/?couponCode=KEEPLEARNING) <br>
 [Especialista em análise de Balanço e DRE (indicadores)](https://www.udemy.com/course/especialista-em-analise-de-balanco-e-dre-indicadores/) <br>
 
-[MMA em Gestão de Custos e Formação de Preços](https://uniube.br/curso/ead/pos-graduacao/mba-em-gestao-de-custos-e-formacao-de-precos) <br>
+[MBA em Gestão de Custos e Formação de Preços](https://uniube.br/curso/ead/pos-graduacao/mba-em-gestao-de-custos-e-formacao-de-precos) <br>
 [MBA em Planejamento Financeiro - SharkPRO](https://faculdadefocus.com.br/curso/planejamento_financeiro_sharkpro) <br>
 [MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
 
