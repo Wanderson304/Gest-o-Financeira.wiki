@@ -4,6 +4,7 @@
 [Especialista em análise de Balanço e DRE (indicadores)](https://www.udemy.com/course/especialista-em-analise-de-balanco-e-dre-indicadores/) <br>
 
 [Mba em Gestão de Custos e Formação de Preços](https://uniube.br/curso/ead/pos-graduacao/mba-em-gestao-de-custos-e-formacao-de-precos) <br>
+[MBA em Planejamento Financeiro - SharkPRO](https://faculdadefocus.com.br/curso/planejamento_financeiro_sharkpro) <br>
 [MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
 
 [Certificação CPA-20 - Veja Aqui](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
