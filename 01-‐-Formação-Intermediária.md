@@ -4,7 +4,7 @@
 [Especialista em análise de Balanço e DRE (indicadores)](https://www.udemy.com/course/especialista-em-analise-de-balanco-e-dre-indicadores/) <br>
 
 [Pós em Gestão de Custos no Cenário Empresarial](https://www.estudesemfronteiras.com/pos-graduacao-ead/ciencias-contabeis/gestao-de-custos-no-cenario-empresarial-600-horas?gad_source=1&gclid=Cj0KCQiAwOe8BhCCARIsAGKeD55RB43jR93CiasLZmas9rMvZkmEye2fhULjq4Tpn0CuF5doVf6rsNoaAoIKEALw_wcB) <br>
-[MBA em Contabilidade e Finanças](https://faculdadefocus.com.br/curso/mba-em-contabilidade-e-financas?gad_source=1&gclid=CjwKCAiA2JG9BhAuEiwAH_zf3qbUdG0Iv4vSR9XdcWQyrtFvyP7zi0I3L7OqcbtLSlAexbvaFgguTBoCwSsQAvD_BwE) <br>
+[MBA em Contabilidade Empresarial](https://posdigital.ung.br/nossos-cursos/mba-em-contabilidade-empresarial/499/32/digital) <br>
 [MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
 
 [[Para de fazer pós sobre Gestão financeira]] <br>
