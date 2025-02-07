@@ -15,6 +15,7 @@ Associado a [Gestão de Contabilidade](https://github.com/Wanderson304/Gest-o-de
 Tente tirar a certificação [CPA-10](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
 
 [MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) - ... <br>
+[Pós em Gestão de Custos no Cenário Empresarial](https://www.estudesemfronteiras.com/pos-graduacao-ead/ciencias-contabeis/gestao-de-custos-no-cenario-empresarial-600-horas?gad_source=1&gclid=Cj0KCQiAwOe8BhCCARIsAGKeD55RB43jR93CiasLZmas9rMvZkmEye2fhULjq4Tpn0CuF5doVf6rsNoaAoIKEALw_wcB) <br>
 
 [Fluxo de Caixa Simples do ZERO](https://www.udemy.com/course/fluxo-de-caixa-simples-do-zero/?couponCode=LEADERSALE24A) <br>
 [Modelagem Financeira, Valuation e Gestão financeira no Excel](https://www.udemy.com/course/modelagem-financeira-valuation-e-gestao-financeira-no-excel/?couponCode=KEEPLEARNING) <br>
