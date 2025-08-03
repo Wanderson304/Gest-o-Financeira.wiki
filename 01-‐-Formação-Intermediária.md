@@ -20,4 +20,3 @@ Tente tirar a certificação [CPA-20](https://github.com/Wanderson304/Gest-o-Fin
 [Modelagem Financeira em Excel: DCF Valuation Model](https://www.udemy.com/course/valuation-modelagem-excel/?couponCode=2021PM25) <br>
 [Valuation E Modelagem Pro](https://valuationnapratica.com.br/) - [[Em Analises]]<br> 
 
-Siga para formação [Avançada](https://github.com/Wanderson304/Gest-o-Financeira/wiki/03-%E2%80%90-Forma%C3%A7%C3%A3o-Avan%C3%A7ada) <br>
