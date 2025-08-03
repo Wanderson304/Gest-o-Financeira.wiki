@@ -7,3 +7,5 @@
 [Valuation e Modelagem Financeira na Prática](https://www.manapratica.com/?gclid=CjwKCAjwjeuyBhBuEiwAJ3vuoSXYDVYHJf0tEBPx7FGcLQyjy7gnBwxqQxfuj-5j_abLIQBmDK-BXBoCSNEQAvD_BwE) <br>
 [FP&A Na Prática 6.0](https://fpanapratica.com.br/?fbclid=IwZXh0bgNhZW0CMTAAAR2_AquQbpvz4cDSjN4_uuGl-tVqXwwIVHiqZOqmud5sblVspPiOOcoRb1Q_aem_AT_bieouknEschV-a1aUyj_n5XxcG_4IhRqypdraPTA8mL2Qvs6yfkobFE-F4itxb-fSLFsLktGxp0PePvE-uAab) <br>
 
+Foco em [GRC](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-%E2%80%90-GRC) <br>
+
