@@ -9,13 +9,13 @@ Associado a [Gestão de Contabilidade](https://github.com/Wanderson304/Gest-o-de
 [Curso de Formação Assistente Financeiro](https://www.udemy.com/course/curso-de-formacao-assistente-financeiro/) <br>
 [Analista de Finanças - Orçamento e Fluxo de Caixa em Excel](https://www.udemy.com/course/curso-orcamento-e-fluxo-de-caixa-em-excel/?couponCode=KEEPLEARNING) <br>
 [Como organizar o financeiro de qualquer empresa](https://www.youtube.com/watch?v=FLMQ8KqIy4E) <br>
-[Gestão financeira empresaria](https://www.wjrconsultingoficial.com.br/feep/financas?utm_source=Others&utm_medium=open&utm_campaign=feep-dezembro1-open-cbo&utm_content=Novo+an%C3%BAncio+de+Vendas+%E2%80%94+Criativos+WJR&utm_id=120240177953200502&utm_term=120240177953430502&fbclid=PAaWdyZAPDx4dleHRuA2FlbQEwAGFkaWQBqy3OINVEBnNydGMGYXBwX2lkDDI1NjI4MTA0MDU1OAABp5b7FNc67_GQAdKD6kr0XclikCo84hOzI_Xc88jz6x3a7vIjNt1b81Uxn1rH_aem_w2DSsrkyhxxWVMiNSekLfA) <br>
 
 [Finanças Corporativas](https://www.udemy.com/course/financas-corporativas-h/?couponCode=KEEPLEARNING) <br>
 [Análise de Balanços - Curso Prático Gratuito para Iniciantes](https://www.youtube.com/watch?v=w4OQ7pRoZwY&list=PLDff-1gxLp-pGX3zaPcPLj927W66sByXM&index=1) <br>
 [Controladoria](https://gjsolucoescontabeis.com.br/controladoria/?utm_source=FB&utm_campaign=CONTROLADORIA+Compras+Advantage%2B+%5BFEV%5D+Campanha%7C120216402872030015&utm_medium=CONTROLADORIA+Compras+Advantage%2B+%5BFEV%5D+Conjunto+de+an%C3%BAncios%7C120216402872020015&utm_content=Controladoria+03%7C120216402872040015&utm_term=Facebook_Desktop_Feed&xcod=FBhQwK21wXxRCONTROLADORIA+Compras+Advantage%2B+%5BFEV%5D+Campanha%7C120216402872030015hQwK21wXxRCONTROLADORIA+Compras+Advantage%2B+%5BFEV%5D+Conjunto+de+an%C3%BAncios%7C120216402872020015hQwK21wXxRControladoria+03%7C120216402872040015hQwK21wXxRFacebook_Desktop_Feed&utm_id=120216402872030015_v2_s01&fbclid=IwY2xjawIaaPZleHRuA2FlbQEwAGFkaWQBqxguds7ZzwEd_mpFqaLHVaRhZtTDaFIVunU6P85lCUgataodlXa4nCp7n6Hvcf2Wv0n3_aem_Qu8HAUaCEu4Y5N-cOF9Viw) <br>
-[Certificação CPA-10 - Veja Aqui](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
 
+[Certificação CPA-10 - Veja Aqui](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
+[Gestão financeira empresaria](https://www.wjrconsultingoficial.com.br/feep/financas?utm_source=Others&utm_medium=open&utm_campaign=feep-dezembro1-open-cbo&utm_content=Novo+an%C3%BAncio+de+Vendas+%E2%80%94+Criativos+WJR&utm_id=120240177953200502&utm_term=120240177953430502&fbclid=PAaWdyZAPDx4dleHRuA2FlbQEwAGFkaWQBqy3OINVEBnNydGMGYXBwX2lkDDI1NjI4MTA0MDU1OAABp5b7FNc67_GQAdKD6kr0XclikCo84hOzI_Xc88jz6x3a7vIjNt1b81Uxn1rH_aem_w2DSsrkyhxxWVMiNSekLfA) <br>
 Tente tirar a certificação [CPA-10](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Certifica%C3%A7%C3%B5es) <br>
 
 [MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) - ... <br>
