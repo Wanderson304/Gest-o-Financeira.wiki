@@ -5,7 +5,7 @@ Associado a [GSTI-Gestao-finaceira-de-TI](https://github.com/Wanderson304/GSTI-G
 Associado a [Concurso/Contabilidade Geral](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.6-Contabilidade-Geral) <br>
 Associado a [Gestão de Contabilidade](https://github.com/Wanderson304/Gest-o-de-Contabilidade/wiki/Forma%C3%A7%C3%A3o) <br>
 
-[Assistente de Departamento Financeiro](https://www.youtube.com/watch?v=uDe-XYTsP1c&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU) - Aula 21 - ... <br>
+[Assistente de Departamento Financeiro](https://www.youtube.com/watch?v=uDe-XYTsP1c&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU) - OK <br>
 [Curso de Formação Assistente Financeiro](https://www.udemy.com/course/curso-de-formacao-assistente-financeiro/) <br>
 [Analista de Finanças - Orçamento e Fluxo de Caixa em Excel](https://www.udemy.com/course/curso-orcamento-e-fluxo-de-caixa-em-excel/?couponCode=KEEPLEARNING) <br>
 [Como organizar o financeiro de qualquer empresa](https://www.youtube.com/watch?v=FLMQ8KqIy4E) <br>
