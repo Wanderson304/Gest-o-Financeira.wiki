@@ -5,6 +5,7 @@
 [Fluxo de Caixa](https://www.youtube.com/watch?v=sNS3OYTi_64&list=PLxf-9FxNknCQFNS0hILjFLAFgc4Is_PpF) - [[Neilane não precisa fazer]] <br>
 [Fluxo de caixa no Power BI - DFC - FP&A](https://www.youtube.com/watch?v=4DJhvl-d6WU) - [[Neilane não precisa fazer]] <br>
 [MOVIMENTO DA CONTA BANCÁRIA - HEBERT BOUZON](https://www.youtube.com/watch?v=ESbCRty8zA0&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU&index=33) <br>
+[ELABORAÇÃO FLUXO DE CAIXA - HEBERT BOUZON](https://www.youtube.com/watch?v=rfBVs_MS6UU&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU&index=38) - [[BASE]]<br>
 
 **Sangria**
 
