@@ -4,6 +4,7 @@
 [Workshop - Gestão de recebimento e cobrança](https://www.youtube.com/watch?v=CGF-S6RVZkM) <br>
 [VENDAS A VISTA E A PRAZO - HEBERT BOUZON](https://www.youtube.com/watch?v=zIyniBCf3A4&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU&index=29) - [[BASE]] <br>
 [ADMINISTRAÇÃO DE CONTAS A RECEBER - HEBERT BOUZON](https://www.youtube.com/watch?v=cX2yr3DqI5M&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU&index=35) <br>
+[DEPARTAMENTO FINANCEIRO AULA 36 - ANTECIPAÇÃO DE RECEBÍVEIS](https://www.youtube.com/watch?v=KOWPRBimnRo&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU&index=36) - [[BASE]] <br>
 
 **Cobrança recorrente**
 
