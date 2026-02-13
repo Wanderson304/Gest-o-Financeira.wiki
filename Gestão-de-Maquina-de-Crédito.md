@@ -1,5 +1,6 @@
 **Gestão de Maquina de Crédito**
 
+[Como Funcionam as Taxas de Máquina de Cartão](https://www.youtube.com/watch?v=9np9jqLOyMg) <br>
 [Como Usar Maquina de Cartão? ](https://www.youtube.com/watch?v=0ue3I7hliHk) <br>
 [COMO fazer COBRANÇA RECORRENTE no SEU NEGÓCIO via BOLETO, CARTÃO de CRÉDITO E PIX?](https://www.youtube.com/watch?v=CsMwmK4cdBw) <br>
 [Qual a MELHOR MÁQUINA de CARTÃO com MENOR TAXA em 2025? Veja o RANKING COMPLETO!](https://www.youtube.com/watch?v=tRHYUXM96sQ&t=1144s) <br>
@@ -9,6 +10,8 @@
 [Mini Curso: Como Fazer Dinheiro e Ter Controle Financeiro Com Seu Cartão de Crédito (Aula 1)](https://www.youtube.com/watch?v=GPHG2YGPz50) <br>
 [Mini Curso: Como Aumentar o Limite do Seu Cartão de Crédito de Forma Rápida! (Aula 2)](https://www.youtube.com/watch?v=H7lvmWo26k4) <br>
 [Mini Curso: 6 Formas de Fazer Dinheiro Com o Seu Cartão de Crédito (Aula 3)](https://www.youtube.com/watch?v=7GO2NAY4YE8) <br>
+[COMO TRABALHAR COM MAQUININHA DE CARTÃO](https://www.youtube.com/watch?v=7z5tMzrapfs) - [[BASE]] <br>
+[Dominando Vendas de Máquinas de Cartão: Todos os Modelos](https://hotmart.com/pt-br/marketplace/produtos/meios-de-pagamentos-dominando-vendas-de-maquinas-de-cartao/H58126879T) <br>
 
 **Máquina de Cartão INFINITEPAY**
 
