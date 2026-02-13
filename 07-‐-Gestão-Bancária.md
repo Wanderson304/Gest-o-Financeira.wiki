@@ -12,3 +12,4 @@
 
 [Conciliação de recebimentos de cartões - Porque e como fazer?](https://www.youtube.com/watch?v=pk93sCEGLDc) <br>
 [CONCILIAÇÃO DE CARTÕES NA PRÁTICA - PASSO A PASSO SIMPLES](https://www.youtube.com/watch?v=aVSflOT_yaU) - [[BASE]] <br>
+[Conciliação de Cartão de Crédito - Na Prática](https://www.youtube.com/watch?v=oKAU9NhvqBA) <br>
