@@ -4,8 +4,10 @@
 [MOVIMENTO DA CONTA BANCÁRIA - HEBERT BOUZON](https://www.youtube.com/watch?v=ESbCRty8zA0&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU&index=33) <br>
 [CONCILIAÇÃO BANCÁRIA - HEBERT BOUZON](https://www.youtube.com/watch?v=Lx5HjxG1O2k&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU&index=34) [[Base]] <br>
 [Como fazer conciliação bancária | É de Farmácia](https://www.youtube.com/watch?v=z-yvUGZX4-E) <br>
+[Conciliação de Recebíveis - Entenda por que você deve fazer isso na sua empresa](https://www.youtube.com/watch?v=HLc94iMGORI) <br>
+[Passo a Passo para Fazer uma Conciliação Bancária no Excel](https://www.youtube.com/watch?v=t4-MTKvcsTg&t=1s) - [[BASE]] <br>
 
 
-**Conciliação Maquininha**
+**Conciliação cartão**
 
 [Conciliação de recebimentos de cartões - Porque e como fazer?](https://www.youtube.com/watch?v=pk93sCEGLDc) <br>
