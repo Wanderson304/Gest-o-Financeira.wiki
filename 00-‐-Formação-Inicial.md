@@ -9,7 +9,7 @@ Associado a [Gestão de Fornecedor](https://github.com/Wanderson304/GSTI-Gestao-
 
 [Assistente de Departamento Financeiro](https://www.youtube.com/watch?v=uDe-XYTsP1c&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU) - OK <br>
 [Como organizar o financeiro de qualquer empresa](https://www.youtube.com/watch?v=FLMQ8KqIy4E) - ... <br>
-[Curso de Formação Assistente Financeiro](https://www.udemy.com/course/curso-de-formacao-assistente-financeiro/) - <br>
+[Curso de Formação Assistente Financeiro](https://www.udemy.com/course/curso-de-formacao-assistente-financeiro/) <br>
 [Analista de Finanças - Orçamento e Fluxo de Caixa em Excel](https://www.udemy.com/course/curso-orcamento-e-fluxo-de-caixa-em-excel/?couponCode=KEEPLEARNING) <br>
 
 [Pró-labore, distribuir o lucro da empresa](https://cont.4blue.com.br/curso-prolabore-e-distribuicao-de-lucros-fbads-lpa/?utm_source=facebook_ads&utm_medium=ADVTG_VD_LIVRO_RECOMENDO&utm_campaign=N4_VENDAS_ISCA_CURSO_PROLABORE_PLR_CBO_ADS_TEST_VIDEO_20251224_LPA&utm_content=VD_EMPRESA_100K&campaignid=120240783520360437&adsetid=120240784117090437&adid=120240784117080437&utm_term=Facebook_Desktop_Feed&utm_id=120240784117090437_v2_s09_e7430&fbclid=IwY2xjawP8XOFleHRuA2FlbQEwAGFkaWQBqy_W5jN7BWJyaWQRMTRUY0pXSm9rZmxiN2hlaGxzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeOocA9KSqoJKVoELdmDpjqEeFECu2g2IX7WGyPtNWyxh0Lwfk7l0j_7xsG70_aem_5dKmmMBrOgMOf7aU7hD4bw) <br>
