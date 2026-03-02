@@ -8,7 +8,7 @@ Associado a [Gestão de Contabilidade](https://github.com/Wanderson304/Gest-o-de
 Associado a [Gestão de Fornecedor](https://github.com/Wanderson304/GSTI-Gestao-de-Fornecedor/wiki/00-%E2%80%90-Geral) <br>
 
 [Assistente de Departamento Financeiro](https://www.youtube.com/watch?v=uDe-XYTsP1c&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU) - OK <br>
-[Como organizar o financeiro de qualquer empresa](https://www.youtube.com/watch?v=FLMQ8KqIy4E) - 08:00 <br>
+[Como organizar o financeiro de qualquer empresa](https://www.youtube.com/watch?v=FLMQ8KqIy4E) - 15:00 <br>
 [Curso de Formação Assistente Financeiro](https://www.udemy.com/course/curso-de-formacao-assistente-financeiro/) <br>
 [Analista de Finanças - Orçamento e Fluxo de Caixa em Excel](https://www.udemy.com/course/curso-orcamento-e-fluxo-de-caixa-em-excel/?couponCode=KEEPLEARNING) <br>
 
