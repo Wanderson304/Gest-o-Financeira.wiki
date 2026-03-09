@@ -4,7 +4,7 @@ Associado a [Gestao de Vendas](https://github.com/Wanderson304/Gestao-de-Vendas/
 Associado a [Administração Financeira e Orçamentária](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.5-Administra%C3%A7%C3%A3o-Financeira-e-Or%C3%A7ament%C3%A1ria) <br>
 Associado a [GSTI Gestao financeira de TI](https://github.com/Wanderson304/GSTI-Gestao-finaceira-de-TI) <br>
 Associado a [Concurso/Contabilidade Geral](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.6-Contabilidade-Geral) <br>
-Associado a [Gestão de Contabilidade](https://github.com/Wanderson304/Gest-o-de-Contabilidade/wiki/Forma%C3%A7%C3%A3o) <br>
+Associado a [Gestão de Contabilidade](https://github.com/Wanderson304/Gest-o-de-Contabilidade/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 Associado a [Gestão de Fornecedor](https://github.com/Wanderson304/GSTI-Gestao-de-Fornecedor/wiki/00-%E2%80%90-Geral) <br>
 
 [Assistente de Departamento Financeiro](https://www.youtube.com/watch?v=uDe-XYTsP1c&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU) - OK <br>
