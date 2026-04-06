@@ -6,6 +6,7 @@
 [Fluxo de caixa no Power BI - DFC - FP&A](https://www.youtube.com/watch?v=4DJhvl-d6WU) - [[Neilane não precisa fazer]] <br>
 [MOVIMENTO DA CONTA BANCÁRIA - HEBERT BOUZON](https://www.youtube.com/watch?v=ESbCRty8zA0&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU&index=33) <br>
 [ELABORAÇÃO FLUXO DE CAIXA - HEBERT BOUZON](https://www.youtube.com/watch?v=rfBVs_MS6UU&list=PLVwutKQViiPA453FreENLuZGAj7JBaQGU&index=38) - [[BASE]]<br>
+[Ciclo de connversão de caixa](https://www.udemy.com/course/curso-de-formacao-assistente-financeiro/learn/lecture/48588775#overview) <br>
 
 **Sangria**
 
