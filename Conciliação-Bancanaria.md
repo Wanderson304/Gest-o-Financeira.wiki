@@ -1,4 +1,4 @@
-**Conciliação cancanaria**
+**Conciliação Bancanaria**
 
 [CONCILIAÇÃO BANCÁRIA PASSO A PASSO - FÁCIL](https://www.youtube.com/watch?v=E5zGwk4ANag) <br>
 [Passo a Passo para Fazer uma Conciliação Bancária no Excel: Aula Completa | Planilha Grátis](https://www.youtube.com/watch?v=t4-MTKvcsTg) <br>
